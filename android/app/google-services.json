@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "35210075454",
+    "project_id": "machinetest-4olmjm",
+    "storage_bucket": "machinetest-4olmjm.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:35210075454:android:f890a08efc9c4ee1f6e06f",
+        "android_client_info": {
+          "package_name": "com.mycompany.machinetest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBxPGISbi9f92uIkc-t8DWCQYxLyV7evFw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
